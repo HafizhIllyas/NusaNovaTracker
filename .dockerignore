@@ -1,0 +1,10 @@
+node_modules
+data
+dist
+coverage
+.git
+.env
+.env.*
+!.env.example
+seed-users.local.json
+*.log
