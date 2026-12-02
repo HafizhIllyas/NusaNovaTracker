@@ -56,8 +56,8 @@ async function main() {
     })
   }
 
-  app.listen(PORT, () => {
-    console.log(`ClaimProof API listening on http://localhost:${PORT} [${appMode}]`)
+  app.listen(PORT, '0.0.0.0', () => {
+    console.log(`ClaimProof API listening on http://0.0.0.0:${PORT} [${appMode}]`)
   })
 }
 
